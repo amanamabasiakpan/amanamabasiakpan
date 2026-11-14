@@ -1,7 +1,63 @@
+<div align="center">
+
 # Amanamabasi Akpan
 
-**IT Support Technician | Network Support | Lagos, Nigeria**
+### Network Engineer · IT Consultant · Certification Coach
 
-Tier 1 & 2 IT Support Technician with experience supporting a 26+ person SME with 28+ Windows and Mac endpoints. Responsible for device provisioning and imaging, user onboarding and offboarding, hardware and software support, printers, LAN and Wi-Fi, CCTV, domains, DNS, business email and Microsoft 365 and Zoho CRM administration. Resolved account access, password resets, permissions, policies, connectivity, Outlook and Teams issues, software installation, OS troubleshooting and remote support. Maintains endpoint updates, asset tracking and day-to-day operational stability. Also supported 120+ program participants with onboarding, access and ongoing customer support. 
+**Reliable networks. Connected business. Practical learning.**
 
-[LinkedIn](https://linkedin.com/in/amanamabasiakpan) · Lagos · Open to IT Support / Network Support
+I explore how technology can solve everyday business problems—
+and help others understand the systems behind it.
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/amanamabasiakpan/)
+[![YouTube](https://img.shields.io/badge/YouTube-Amanam_Teaches-FF0000?style=for-the-badge)](https://www.youtube.com/@amanamteaches)
+[![Email](https://img.shields.io/badge/Email-Let’s_Talk-D9581A?style=for-the-badge)](mailto:amanamabasiakpan@gmail.com)
+
+</div>
+
+---
+
+## A little about me
+
+I’m interested in the intersection of **IT infrastructure, business
+technology and practical education**.
+
+My approach is simple: understand the problem, explain the options
+clearly, and connect technical concepts to useful outcomes.
+
+Here, I share what I’m building, testing and learning.
+
+## What you’ll find here
+
+| Area | What I explore |
+| :--- | :--- |
+| **Networking** | Routing, switching, segmentation, reliability and troubleshooting |
+| **Security** | Security visibility, access controls and practical lab exercises |
+| **Cloud & self-hosting** | Hosting choices, operational costs and open-source alternatives |
+| **Business technology** | Software integrations, automation and connected workflows |
+| **Learning** | Certification labs, technical notes and step-by-step explanations |
+
+## From the lab to the real world
+
+My repositories will bring together:
+
+- **Hands-on labs** with configurations and clear explanations.
+- **Project notes** covering decisions, trade-offs and lessons learned.
+- **Practical guides** built around problems organisations encounter.
+- **Study resources** for developing stronger IT foundations.
+
+> Understand the why. Practise the how. Document what you learn.
+
+---
+
+<div align="center">
+
+### Let’s connect
+
+Watch practical lessons on **[Amanam Teaches](https://www.youtube.com/@amanamteaches)**,  
+connect on **[LinkedIn](https://www.linkedin.com/in/amanamabasiakpan/)**,  
+or **[send me an email](mailto:amanamabasiakpan@gmail.com)**.
+
+</div>
