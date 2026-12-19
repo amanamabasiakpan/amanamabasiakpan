@@ -40,24 +40,24 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/architect.webp" alt="Netkit Architect home page: turn a network brief into a design" width="100%"></a>
-<h4>Netkit Architect</h4>
+<h4><img src="assets/icons/netkit-architect.svg" width="22" height="22" align="absmiddle" alt="Netkit Architect icon">&nbsp;Netkit Architect</h4>
 Describe a network in plain words and work it into a design you can review: addressing, topology and configuration drafts. Includes nine free network calculators (subnetting, VLSM, CIDR, wildcard masks, route summarisation, IPv6, bandwidth) that run entirely in your browser.
 </td>
 <td width="50%" valign="top">
 <a href="https://academy.bysontechnologies.com"><img src="assets/projects/academy.webp" alt="Byson Academy home page: get CCNA-ready" width="100%"></a>
-<h4>Byson Academy</h4>
+<h4><img src="assets/icons/academy.svg" width="22" height="22" align="absmiddle" alt="Byson Academy icon">&nbsp;Byson Academy</h4>
 Free CCNA lessons, hands-on labs and quizzes with worked answers, plus a free IT job board for people starting their networking careers.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/business-os.webp" alt="Byson Business OS home dashboard: what needs you now, leads, proposals, clients and programmes" width="100%"></a>
-<h4>Byson Business OS</h4>
+<h4><img src="assets/icons/business-os.svg" width="22" height="22" align="absmiddle" alt="Byson Business OS icon">&nbsp;Byson Business OS</h4>
 One workspace for running a small business: sales pipeline, clients and students, documents, content, and email marketing, with one login and one task list. Comes as a hosted cloud service or built to order.
 </td>
 <td width="50%" valign="top">
 <a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/send.webp" alt="Byson Send dashboard: subscribers, campaigns, open and click rates" width="100%"></a>
-<h4>Byson Send</h4>
+<h4><img src="assets/icons/send.svg" width="22" height="22" align="absmiddle" alt="Byson Send icon">&nbsp;Byson Send</h4>
 Self-hosted email marketing: campaigns, automations, landing pages, a CRM and WhatsApp, with bounce and complaint handling built in. No monthly per-subscriber bill.
 </td>
 </tr>
@@ -73,7 +73,7 @@ I do this work with **[Byson Technologies](https://www.bysontechnologies.com)**,
 <tr>
 <td width="33%" align="center" valign="top">
 <a href="https://web.bysontechnologies.com"><img src="assets/projects/web.webp" alt="Byson Web Studio home page" width="100%"></a><br>
-<b>Byson Web Studio</b><br><sub>Studio site · websites and custom apps</sub>
+<img src="assets/icons/byson-web.svg" width="22" height="22" align="absmiddle" alt="Byson Web Studio icon">&nbsp;<b>Byson Web Studio</b><br><sub>Studio site · websites and custom apps</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="https://tahsimlogistics.com"><img src="assets/projects/tahsim.webp" alt="Tahsim Logistics website: UK to Nigeria shipping" width="100%"></a><br>
