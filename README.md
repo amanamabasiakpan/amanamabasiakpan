@@ -1,13 +1,7 @@
 <div align="center">
 
-<img src="assets/profile-banner.webp" alt="Illustrated network switch, patch cables and a notebook on a midnight-blue desk" width="100%">
+<img src="assets/profile-banner.webp" alt="Amanamabasi Akpan, Network and Security Engineer in Lagos, beside a network topology with an edge router, two core switches and four access switches" width="100%">
 
-# Amanamabasi Akpan
-
-**Network & Security Engineer · IT Educator · Lagos, Nigeria**
-
-I design networks that stay up, secure the workplaces that run on them,<br>
-and teach people to do the same, one lab at a time.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-amanamabasi.bysontechnologies.com-0F766E?style=flat-square)](https://amanamabasi.bysontechnologies.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanamabasiakpan/)
@@ -53,6 +47,18 @@ Describe a network in plain words and work it into a design you can review: addr
 <a href="https://academy.bysontechnologies.com"><img src="assets/projects/academy.webp" alt="Byson Academy home page: get CCNA-ready" width="100%"></a>
 <h4>Byson Academy</h4>
 Free CCNA lessons, hands-on labs and quizzes with worked answers, plus a free IT job board for people starting their networking careers.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/business-os.webp" alt="Byson Business OS home dashboard: what needs you now, leads, proposals, clients and programmes" width="100%"></a>
+<h4>Byson Business OS</h4>
+One workspace for running a small business: sales pipeline, clients and students, documents, content, and email marketing, with one login and one task list. Comes as a hosted cloud service or built to order.
+</td>
+<td width="50%" valign="top">
+<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/send.webp" alt="Byson Send dashboard: subscribers, campaigns, open and click rates" width="100%"></a>
+<h4>Byson Send</h4>
+Self-hosted email marketing: campaigns, automations, landing pages, a CRM and WhatsApp, with bounce and complaint handling built in. No monthly per-subscriber bill.
 </td>
 </tr>
 </table>
