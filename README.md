@@ -1,129 +1,111 @@
-<div align="center">
+<img src="assets/profile-banner-2026.webp" alt="Amanamabasi Akpan: technology that works the way it should. Technical support, cybersecurity and networks." width="100%">
 
-<img src="assets/profile-banner.webp" alt="Amanamabasi Akpan, Network and Security Engineer in Lagos, beside a network topology with an edge router, two core switches and four access switches" width="100%">
+[Portfolio](https://amanamabasi.bysontechnologies.com) · [LinkedIn](https://www.linkedin.com/in/amanamabasiakpan/) · [Credly](https://www.credly.com/users/amanamabasi-akpan) · [YouTube](https://www.youtube.com/@amanamteaches) · [Email](mailto:amanamabasiakpan@gmail.com)
 
+### About me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-amanamabasi.bysontechnologies.com-0F766E?style=flat-square)](https://amanamabasi.bysontechnologies.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanamabasiakpan/)
-[![YouTube · Amanam Teaches](https://img.shields.io/badge/YouTube-Amanam_Teaches-C4302B?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@amanamteaches)
-[![Email](https://img.shields.io/badge/Email-amanamabasi%40bysontechnologies.com-285E50?style=flat-square)](mailto:amanamabasi@bysontechnologies.com)
+I'm Amanam, a technical support and cybersecurity engineer in Lagos. I start with who will use a system, what they need to reach and what they should never touch. Then I choose the simplest design that does the job, try to break it, and write it down so someone else can run it.
 
-</div>
+I also build websites, software and AI workflows, and I teach CCNA as [Amanam Teaches](https://www.youtube.com/@amanamteaches). I'm the founder of [Byson Technologies](https://www.bysontechnologies.com).
 
----
-
-### 👋 About me
-
-- 🌐 **Networks first.** Routing, switching, VLANs, OSPF, NAT, ACLs, Wi-Fi, built and tested in Packet Tracer and Cisco Modeling Labs.
-- 🔐 **Secure by default.** Identity, MFA, Conditional Access and device compliance with Microsoft 365 and Intune; Windows Server and Active Directory underneath.
-- 🎓 **Teaching is how I learn twice.** Free CCNA lessons, labs and quizzes on [Byson Academy](https://academy.bysontechnologies.com) and step-by-step walkthroughs on [Amanam Teaches](https://www.youtube.com/@amanamteaches).
-- 🛠️ **I build the tools I wish I had.** Browser-based network calculators, a network design workspace, and practical lab guides.
-
-> **My lab loop** · Draw the topology → build one piece → break it on purpose → verify the fix → write down what changed.
-
----
-
-### 🧪 Pick a lab
+### Labs you can try
 
 | Lab | What you'll practise |
 | :--- | :--- |
-| **[Campus Network Lab](https://github.com/amanamabasiakpan/Campus-Network-Lab)** | A three-department Packet Tracer network with VLANs, inter-VLAN routing, OSPF, PAT and ACLs. |
-| **[Small Office Guest Isolation](https://github.com/amanamabasiakpan/soho-guest-isolation)** | Keep staff devices and shared resources apart from an internet-only guest network. |
-| **[Windows Active Directory Lab](https://github.com/amanamabasiakpan/windows-ad-lab)** | A small domain with DNS, DHCP, organisational units and Group Policy. |
-| **[Microsoft 365 & Intune Lab](https://github.com/amanamabasiakpan/m365-intune-lab)** | Test-tenant identities, MFA, Conditional Access, device enrolment and compliance. |
+| **[Campus network](https://github.com/amanamabasiakpan/Campus-Network-Lab)** | Three departments in Packet Tracer: VLANs, inter-VLAN routing, OSPF, PAT and ACLs |
+| **[Small office guest isolation](https://github.com/amanamabasiakpan/soho-guest-isolation)** | Staff devices and shared files kept apart from guest Wi-Fi |
+| **[Windows Active Directory](https://github.com/amanamabasiakpan/windows-ad-lab)** | A small domain with DNS, DHCP, organisational units and Group Policy |
+| **[Microsoft 365 and Intune](https://github.com/amanamabasiakpan/m365-intune-lab)** | Users, MFA, Conditional Access, device enrolment and compliance |
 
----
-
-### 🚧 What I'm working on
+### What I'm building
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/architect.webp" alt="Netkit Architect home page: turn a network brief into a design" width="100%"></a>
-<h4><img src="assets/icons/netkit-architect.svg" width="22" height="22" align="absmiddle" alt="Netkit Architect icon">&nbsp;Netkit Architect</h4>
-Describe a network in plain words and work it into a design you can review: addressing, topology and configuration drafts. Includes nine free network calculators (subnetting, VLSM, CIDR, wildcard masks, route summarisation, IPv6, bandwidth) that run entirely in your browser.
+<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/business-os-2026.webp" alt="Byson Business OS home page: run the whole business from one place" width="100%"></a><br>
+<img src="assets/icons/business-os.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Byson Business OS</b><br>
+Sales, clients, email, WhatsApp and content in one place. Built to order.
 </td>
 <td width="50%" valign="top">
-<a href="https://academy.bysontechnologies.com"><img src="assets/projects/academy.webp" alt="Byson Academy home page: get CCNA-ready" width="100%"></a>
-<h4><img src="assets/icons/academy.svg" width="22" height="22" align="absmiddle" alt="Byson Academy icon">&nbsp;Byson Academy</h4>
-Free CCNA lessons, hands-on labs and quizzes with worked answers, plus a free IT job board for people starting their networking careers.
+<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/architect-2026.webp" alt="Netkit Architect home page: your next network, thought through before you plug in" width="100%"></a><br>
+<img src="assets/icons/netkit-architect.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Netkit Architect</b><br>
+Turns a network brief into a design you can review: addressing, layout and draft settings.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/business-os.webp" alt="Byson Business OS home dashboard: what needs you now, leads, proposals, clients and programmes" width="100%"></a>
-<h4><img src="assets/icons/business-os.svg" width="22" height="22" align="absmiddle" alt="Byson Business OS icon">&nbsp;Byson Business OS</h4>
-One workspace for running a small business: sales pipeline, clients and students, documents, content, and email marketing, with one login and one task list. Comes as a hosted cloud service or built to order.
+<a href="https://academy.bysontechnologies.com"><img src="assets/projects/academy-2026.webp" alt="Byson Academy home page: get CCNA-ready" width="100%"></a><br>
+<img src="assets/icons/academy.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Byson Academy</b><br>
+CCNA lessons, labs, quizzes with worked answers, and coaching.
 </td>
 <td width="50%" valign="top">
-<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/send.webp" alt="Byson Send dashboard: subscribers, campaigns, open and click rates" width="100%"></a>
-<h4><img src="assets/icons/send.svg" width="22" height="22" align="absmiddle" alt="Byson Send icon">&nbsp;Byson Send</h4>
-Self-hosted email marketing: campaigns, automations, landing pages, a CRM and WhatsApp, with bounce and complaint handling built in. No monthly per-subscriber bill.
+<a href="https://web.bysontechnologies.com"><img src="assets/projects/web-2026.webp" alt="Byson Web home page: built to make an impression" width="100%"></a><br>
+<img src="assets/icons/byson-web.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;<b>Byson Web</b><br>
+Websites, landing pages and custom apps.
 </td>
 </tr>
 </table>
 
-I do this work with **[Byson Technologies](https://www.bysontechnologies.com)**, building websites, business apps and IT for small businesses in Lagos.
-
----
-
-### 🎨 Recent builds
+### Client websites
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
-<a href="https://web.bysontechnologies.com"><img src="assets/projects/web.webp" alt="Byson Web Studio home page" width="100%"></a><br>
-<img src="assets/icons/byson-web.svg" width="22" height="22" align="absmiddle" alt="Byson Web Studio icon">&nbsp;<b>Byson Web Studio</b><br><sub>Studio site · websites and custom apps</sub>
-</td>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 <a href="https://tahsimlogistics.com"><img src="assets/projects/tahsim.webp" alt="Tahsim Logistics website: UK to Nigeria shipping" width="100%"></a><br>
-<b>Tahsim Logistics</b><br><sub>Freight company · quotes and tracking</sub>
+<b>Tahsim Logistics</b><br>UK and Nigeria freight
 </td>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 <a href="https://plutoniumdentaclinic.com"><img src="assets/projects/plutonium.webp" alt="Plutonium Dental Clinic website" width="100%"></a><br>
-<b>Plutonium Dental Clinic</b><br><sub>Healthcare · bookings on WhatsApp</sub>
+<b>Plutonium Dental Clinic</b><br>Dental clinic in Lagos
 </td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 <a href="https://modg-hospital.vercel.app"><img src="assets/projects/modg.webp" alt="Mother of Divine Grace Maternity and Health Clinic website" width="100%"></a><br>
-<b>Mother of Divine Grace</b><br><sub>Maternity and health clinic</sub>
-</td>
-<td colspan="2" valign="middle" align="center">
-<sub>More work: <a href="https://web.bysontechnologies.com">web.bysontechnologies.com</a> · <a href="https://amanamabasi.bysontechnologies.com">my portfolio</a></sub>
+<b>Mother of Divine Grace</b><br>Maternity and health clinic
 </td>
 </tr>
 </table>
 
+### More projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.bysontechnologies.com"><img src="assets/projects/technologies-2026.webp" alt="Byson Technologies home page" width="100%"></a><br>
+<b>Byson Technologies</b><br>My company site: web, cloud, training, support and solar
+</td>
+<td width="33%" valign="top">
+<a href="https://www.bysontechnologies.com/products.html#speedfire"><img src="assets/projects/speedfire.webp" alt="Byson Speedfire practice library" width="100%"></a><br>
+<b>Byson Speedfire</b><br>CCNA practice, exam simulator and labs
+</td>
+<td width="33%" valign="top">
+<a href="https://www.bysontechnologies.com/products.html"><img src="assets/projects/delivery.webp" alt="Byson Delivery: dispatch, track, deliver" width="100%"></a><br>
+<b>Byson Delivery</b><br>Dispatch, live tracking and proof of delivery
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jamesakpan.vercel.app"><img src="assets/projects/james.webp" alt="James Thompson Akpan para badminton website" width="100%"></a><br>
+<b>James Thompson Akpan</b><br>Para badminton showcase with a 3D shuttlecock
+</td>
+<td width="33%" valign="top">
+<a href="https://thecourtyard-theta.vercel.app"><img src="assets/projects/courtyard.webp" alt="The Courtyard House website" width="100%"></a><br>
+<b>The Courtyard House</b><br>Concept: a 3D walk through a home
+</td>
+<td width="33%" valign="top">
+<a href="https://byson-safetrace.vercel.app"><img src="assets/projects/safetrace.webp" alt="SafeTrace concept website" width="100%"></a><br>
+<b>SafeTrace</b><br>Concept: helping find missing people
+</td>
+</tr>
+</table>
+
+More on [my portfolio](https://amanamabasi.bysontechnologies.com).
+
+### What I work with
+
+**Networks:** Cisco IOS, Packet Tracer, Cisco Modeling Labs, Wireshark<br>
+**Systems and security:** Windows Server, Active Directory, Microsoft 365, Intune, Entra ID<br>
+**Building:** JavaScript, Node.js, Python, SQLite, HTML and CSS
+
 ---
 
-### 🧰 Tools I reach for
-
-**Networking** · Cisco IOS · Packet Tracer · Cisco Modeling Labs · Wireshark<br>
-**Microsoft** · Windows Server · Active Directory · Microsoft 365 · Intune · Entra ID<br>
-**Building** · JavaScript · Node.js · Python · SQLite · HTML & CSS
-
----
-
-### 📊 GitHub activity
-
-<div align="center">
-
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Famanamabasiakpan&query=%24.public_repos&label=Public%20repos&style=flat-square&color=285E50)](https://github.com/amanamabasiakpan?tab=repositories)
-[![GitHub stars](https://img.shields.io/github/stars/amanamabasiakpan?label=Stars&style=flat-square&color=A95C32)](https://github.com/amanamabasiakpan?tab=repositories)
-[![GitHub followers](https://img.shields.io/github/followers/amanamabasiakpan?label=Followers&style=flat-square&color=305D87)](https://github.com/amanamabasiakpan?tab=followers)
-
-<a href="https://github.com/amanamabasiakpan">
-  <img src="https://streak-stats.demolab.com/?user=amanamabasiakpan&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub total contributions, current streak and longest streak" width="495">
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-**Learning networking?** Start with a lab above, then [watch the walkthroughs](https://www.youtube.com/@amanamteaches).<br>
-**Need a network, website or business app?** [Say hello](mailto:amanamabasi@bysontechnologies.com).
-
-</div>
+**What keeps breaking in your business?** [Tell me](mailto:amanamabasiakpan@gmail.com) and I'll tell you what I'd fix first.
