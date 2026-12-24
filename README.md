@@ -4,7 +4,7 @@
 
 ### About me
 
-I'm Amanam, a technical support and cybersecurity engineer in Lagos. I start with who will use a system, what they need to reach and what they should never touch. Then I choose the simplest design that does the job, try to break it, and write it down so someone else can run it.
+I'm Amanam, a technical support and cybersecurity engineer. I start with who will use a system, what they need to reach and what they should never touch. Then I choose the simplest design that does the job, try to break it, and write it down so someone else can run it.
 
 I also build websites, software and AI workflows, and I teach CCNA as [Amanam Teaches](https://www.youtube.com/@amanamteaches). I'm the founder of [Byson Technologies](https://www.bysontechnologies.com).
 
@@ -56,7 +56,7 @@ Websites, landing pages and custom apps.
 </td>
 <td width="33%" valign="top">
 <a href="https://plutoniumdentaclinic.com"><img src="assets/projects/plutonium.webp" alt="Plutonium Dental Clinic website" width="100%"></a><br>
-<b>Plutonium Dental Clinic</b><br>Dental clinic in Lagos
+<b>Plutonium Dental Clinic</b><br>Dental clinic
 </td>
 <td width="33%" valign="top">
 <a href="https://modg-hospital.vercel.app"><img src="assets/projects/modg.webp" alt="Mother of Divine Grace Maternity and Health Clinic website" width="100%"></a><br>
